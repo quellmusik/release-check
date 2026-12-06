@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+.env
+.env.*
+sample_release_quell/
+*.wav
+*.jpg
+*.jpeg
+*.png
+.DS_Store
+Thumbs.db
